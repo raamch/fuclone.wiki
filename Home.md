@@ -1,8 +1,4 @@
-#######################################
-##             FUCLONE 1.0           ##
-#######################################
-
-Fuclone application clones tables from Fusion cloud to local database.
+FUCLONE: Application to clone tables from Fusion ERP cloud to local database.
 
 Fuclone package files:
 ----------------------
